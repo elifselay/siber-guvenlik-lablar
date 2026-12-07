@@ -12,6 +12,15 @@ Tüm denemeler kendi bilgisayarımda, yalnızca `127.0.0.1` (loopback) üzerinde
 | Hafta 5 — UDP ile 4000 bayt | `hafta5_udp/` | ![](ekran_goruntuleri/hafta5.png) |
 | 17.11 — TCP + JSON sunucu/istemci | `hafta_17-11_tcp_json/` | ![](ekran_goruntuleri/17-11_tcp_json.png) |
 
+| 01.12 — Web açıkları lab'ı (siber_app) | `01-12_web_lab/` | derste çekilen fotoğraflar |
+
+## 01.12 — Web açıkları lab'ı
+Derste hocanın laboratuvar sunucusunda (172.16.107.45:9005) yapıldı.
+- `2_xss_normal_merhaba.jpg` — XSS normal test: `comment=Merhaba` metin olarak göründü
+- `3_xss_html_kalin_yazi.jpg` — `<b>Kalın yazı</b>` girdisi HTML olarak yorumlandı
+- `1_xss_alert.jpg` — `<script>alert('XSS Testi')</script>` çalıştı, uyarı penceresi açıldı
+- `4_sql_injection.jpg` — `' OR '1'='1` girdisi kullanıcı adı olmadan kayıt döndürdü
+
 ## Hafta 3 — SYN paketleri
 `syn_flood_lab_demo.py` (hocanın güvenli sürümü) 20 adet TCP SYN paketi üretip `syn_lab_demo.pcap` dosyasına yazar, ağa göndermez.
 Wireshark filtresi: `tcp.flags.syn==1 && tcp.flags.ack==0` → 20 paket.
