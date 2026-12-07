@@ -3,7 +3,7 @@
 **Öğrenci:** Elif Selay Yener — 2322120080
 **Ders:** Siber Güvenlik (Samet Gümüş) — İstanbul Esenyurt Üniversitesi, Bilgisayar Mühendisliği
 
-Tüm denemeler kendi bilgisayarımda, yalnızca `127.0.0.1` (loopback) üzerinde yapıldı.
+Hafta 3, 5 ve 17.11 denemeleri kendi bilgisayarımda, yalnızca `127.0.0.1` (loopback) üzerinde yapıldı. 01.12 lab'ı derste hocanın laboratuvar sunucusunda yapıldı.
 
 | Lab | Klasör | Ekran görüntüsü |
 |---|---|---|
@@ -11,7 +11,6 @@ Tüm denemeler kendi bilgisayarımda, yalnızca `127.0.0.1` (loopback) üzerinde
 | Hafta 4 — Bash ping scripti | ayrı repo: [siber-guvenlik-hafta4-odevi](https://github.com/elifselay/siber-guvenlik-hafta4-odevi) | |
 | Hafta 5 — UDP ile 4000 bayt | `hafta5_udp/` | ![](ekran_goruntuleri/hafta5.png) |
 | 17.11 — TCP + JSON sunucu/istemci | `hafta_17-11_tcp_json/` | ![](ekran_goruntuleri/17-11_tcp_json.png) |
-
 | 01.12 — Web açıkları lab'ı (siber_app) | `01-12_web_lab/` | derste çekilen fotoğraflar |
 
 ## 01.12 — Web açıkları lab'ı
